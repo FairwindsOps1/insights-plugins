@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.3.5
+* Bump indirect libraries dependencies
+
 ## 2.3.4
 * Bump library github.com/fairwindsops/polaris to v0.0.0-20260427183900-1fdfec73a1a6
 
