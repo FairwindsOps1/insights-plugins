@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.19
+* Bump library sigs.k8s.io/controller-runtime to v0.24.0
+* Bump indirect libraries dependencies
+
 
 ## 0.5.18
 * Improving renovate

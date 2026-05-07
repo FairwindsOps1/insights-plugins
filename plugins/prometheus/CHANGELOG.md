@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.3
+* Bump library sigs.k8s.io/controller-runtime to v0.24.0
+* Bump indirect libraries dependencies
+
 ## 1.9.2
 * Bump library k8s.io/api to v0.36.0
 * Bump library k8s.io/apimachinery to v0.36.0

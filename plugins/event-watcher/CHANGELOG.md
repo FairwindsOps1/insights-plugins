@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.25
+* Bump library sigs.k8s.io/controller-runtime to v0.24.0
+* Bump indirect libraries dependencies
+
 ## 0.2.24
 * Bump library github.com/aws/aws-sdk-go-v2 to v1.41.7
 * Bump library github.com/aws/aws-sdk-go-v2/config to v1.32.17

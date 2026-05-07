@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.20
+* Bump library sigs.k8s.io/controller-runtime to v0.24.0
+* Bump indirect libraries dependencies
+
 ## 0.4.19
 * Bump library github.com/falcosecurity/falcosidekick to v0.0.0-20260424092138-21268790da5b
 
